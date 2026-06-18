@@ -9,8 +9,7 @@ Windows 上可以直接双击或在 PowerShell 里运行：
 ```powershell
 .\start-dev.cmd
 ```
-
-脚本会优先使用系统里的 `npm` 或 `pnpm`。如果当前电脑没有安装 Node.js，它会尝试使用 Codex 桌面环境自带的 Node.js。启动后打开：
+启动后打开：
 
 ```text
 http://127.0.0.1:5173/
